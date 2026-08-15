@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HookedSMS</string>
+
+    <string name="nav_messages">Mensajes</string>
+    <string name="nav_settings">Ajustes</string>
+
+    <string name="main_title">Mensajes interceptados</string>
+    <string name="main_empty_title">Aún no hay mensajes</string>
+    <string name="main_empty_subtitle">Los mensajes de remitentes permitidos aparecerán aquí en tiempo real.</string>
+    <string name="main_sync_status_pending">Pendiente</string>
+    <string name="main_sync_status_synced">Sincronizado</string>
+    <string name="main_sync_status_failed">Fallido</string>
+    <string name="main_sync_attempts">Intentos: %1$d</string>
+
+    <string name="permission_rationale_title">Se requiere acceso a SMS</string>
+    <string name="permission_rationale_body">HookedSMS necesita permisos de SMS para interceptar y reenviar mensajes de tus remitentes permitidos.</string>
+    <string name="permission_grant_action">Conceder permisos</string>
+    <string name="permission_denied_title">Permisos denegados</string>
+    <string name="permission_denied_body">Sin permisos de SMS, HookedSMS no puede interceptar mensajes entrantes. Abre los ajustes de la app para concederlos manualmente.</string>
+    <string name="permission_open_settings_action">Abrir ajustes de la app</string>
+
+    <string name="battery_optimization_title">Desactivar optimización de batería</string>
+    <string name="battery_optimization_body">Android puede cerrar HookedSMS en segundo plano a menos que esté exento de la optimización de batería (modo Doze).</string>
+    <string name="battery_optimization_action">Desactivar optimización de batería</string>
+    <string name="battery_optimization_dismiss">Ahora no</string>
+
+    <string name="settings_title">Ajustes</string>
+    <string name="settings_section_senders">Remitentes permitidos</string>
+    <string name="settings_senders_empty">No hay remitentes configurados. Los mensajes se ignorarán hasta que agregues al menos uno.</string>
+    <string name="settings_add_sender_hint">Número de teléfono (ej. +15551234567)</string>
+    <string name="settings_add_sender_action">Agregar</string>
+    <string name="settings_remove_sender_action">Eliminar remitente</string>
+
+    <string name="settings_section_storage">Almacenamiento local</string>
+    <string name="settings_max_messages_label">Máximo de mensajes almacenados</string>
+    <string name="settings_max_messages_helper">Los mensajes más antiguos se eliminan automáticamente al alcanzar este límite.</string>
+
+    <string name="settings_section_server">Servidor remoto</string>
+    <string name="settings_server_url_label">URL del servidor</string>
+    <string name="settings_server_url_hint">https://ejemplo.com/webhook</string>
+
+    <string name="settings_section_auth">Autenticación</string>
+    <string name="settings_hmac_secret_label">Clave secreta HMAC</string>
+    <string name="settings_hmac_secret_helper">Se usa para firmar cada solicitud con un encabezado X-Signature.</string>
+    <string name="settings_headers_label">Encabezados HTTP personalizados</string>
+    <string name="settings_add_header_key_hint">Nombre del encabezado</string>
+    <string name="settings_add_header_value_hint">Valor del encabezado</string>
+    <string name="settings_add_header_action">Agregar encabezado</string>
+    <string name="settings_remove_header_action">Eliminar encabezado</string>
+
+    <string name="settings_test_connection_action">Probar conexión</string>
+    <string name="settings_test_connection_in_progress">Probando…</string>
+    <string name="settings_test_connection_success">Conexión exitosa</string>
+    <string name="settings_test_connection_failure">Conexión fallida: %1$s</string>
+
+    <string name="settings_save_action">Guardar</string>
+
+    <string name="settings_section_language">Idioma</string>
+
+    <string name="content_description_status_icon">Estado de sincronización</string>
+</resources>

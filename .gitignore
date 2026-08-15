@@ -1,0 +1,55 @@
+# Gradle
+.gradle/
+**/build/
+gradle-app.setting
+
+# Local config — machine-specific, must never be committed
+local.properties
+
+# Secrets — API keys, signing configs, anything meant to stay out of version control
+*.keystore
+*.jks
+keystore.properties
+secrets.properties
+key.properties
+*secret*.properties
+.env
+.env.*
+
+# Signing
+*.pepk
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+*.ipr
+*.iws
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+
+# Android
+*.apk
+*.aab
+*.ap_
+*.dex
+/captures
+output.json
+
+# Log/generated files
+*.log
+.DS_Store
+Thumbs.db
+
+# Kotlin
+.kotlin/
+
+# Freeline
+freeline.py
+freeline/
+freeline_project_description.json
+
+# VS Code (if anyone opens this project there)
+.vscode/

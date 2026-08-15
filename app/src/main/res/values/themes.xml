@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Compose owns all real theming (see presentation/theme); this only satisfies the
+         manifest's android:theme requirement for the window background before Compose draws.
+         Must still descend from Theme.AppCompat: MainActivity extends AppCompatActivity (for
+         per-app language support), and AppCompat's setContentView(View) — which Compose's
+         setContent() calls under the hood — throws unless the theme is AppCompat-derived. -->
+    <style name="Theme.HookedSMS" parent="Theme.AppCompat.DayNight.NoActionBar" />
+</resources>
