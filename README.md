@@ -4,6 +4,10 @@ An Android app that intercepts incoming SMS messages from a configurable allow-l
 
 Built with Kotlin, Jetpack Compose, Clean Architecture (domain/data/presentation), Hilt, Room, Retrofit/OkHttp, and WorkManager.
 
+| Home Page | Settings Page |
+| :---: | :---: |
+| <img width="1080" height="2424" alt="image" src="https://github.com/user-attachments/assets/5f10b454-4bd8-44e8-875d-f100027253b5" /> | <img width="1080" height="2424" alt="image" src="https://github.com/user-attachments/assets/0cbee6da-aae7-4122-9efc-3bab827d969b" /> |
+
 ## How it works
 
 ```
